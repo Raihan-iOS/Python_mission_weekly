@@ -26,56 +26,60 @@
 # চারটা উত্তর মিললে বুঝবেন আপনার লজিক ঠিক আছে ✅
 
 total_units = float(input("Enter your total Unit:"))
-print(f"\nYour Total Units:             {total_units}\n")
-electricity_cost = 0.0
 
-if  total_units <=  75:
-    electricity_cost = electricity_cost + (total_units * 5)
-    print(f"1 - 75 Units cost:            {electricity_cost} TAKA \n")
-    print(f"------------------------------------------")
-    print(f"Total Units cost:             {electricity_cost} TAKA \n")
-    
-elif total_units <= 200:
-    electricity_cost = electricity_cost + (75 * 5)
-    print(f"1 - 75 Units cost:            {75 * 5} TAKA \n")
-    total_units = total_units - 75
-    electricity_cost = electricity_cost + (total_units * 7)
-    print(f"76 - 200 Units cost:          {total_units * 7} TAKA \n")
-    print(f"------------------------------------------")
-    print(f"Total Units cost:             {electricity_cost} TAKA \n")
-elif total_units <= 300:
-    electricity_cost = electricity_cost + (75 * 5)
-    print(f"1 - 75 Units cost:            {75 * 5} TAKA \n")
-    total_units = total_units - 75
-    electricity_cost = electricity_cost + (125 * 7)
-    print(f"76 - 200 Units cost:          {125 * 7} TAKA \n")
-    total_units = total_units - 125
-    electricity_cost = electricity_cost + (total_units * 8)
-    print(f"201 - 300 Units cost:         {total_units * 8} TAKA \n")
-    print(f"------------------------------------------")
-    print(f"Total Units cost:             {electricity_cost} TAKA \n")
-
-elif total_units > 300:
-    electricity_cost = electricity_cost + (75 * 5)
-    print(f"1 - 75 Units cost:            {75 * 5} TAKA \n")
-    total_units = total_units - 75
-    electricity_cost = electricity_cost + (125 * 7)
-    print(f"76 - 200 Units cost:          {125 * 7} TAKA \n")
-    total_units = total_units - 125
-    electricity_cost = electricity_cost + (100 * 8)
-    print(f"201 - 300 Units cost:         {100 * 8} TAKA \n")
-    total_units = total_units - 100
-    electricity_cost = electricity_cost + (total_units * 10)
-    print(f"More than 300 Units cost:     {total_units * 10} TAKA \n")
-    print(f"------------------------------------------")
-    print(f"Total Units cost:             {electricity_cost} TAKA \n")
-
+if total_units < 0:
+    print("Unit cannot be negative!! \n")
 else:
-    print("Unit cannot be negative")
+    print(f"\nYour Total Units:             {total_units}\n")
+    electricity_cost = 0.0
+
+    if  total_units <=  75:
+        electricity_cost = electricity_cost + (total_units * 5)
+        print(f"1 - 75 Units cost:            {electricity_cost} TAKA \n")
+        print(f"------------------------------------------")
+        print(f"Total Units cost:             {electricity_cost} TAKA \n")
+
+    elif total_units <= 200:
+        electricity_cost = electricity_cost + (75 * 5)
+        print(f"1 - 75 Units cost:            {75 * 5} TAKA \n")
+        total_units = total_units - 75
+        electricity_cost = electricity_cost + (total_units * 7)
+        print(f"76 - 200 Units cost:          {total_units * 7} TAKA \n")
+        print(f"------------------------------------------")
+        print(f"Total Units cost:             {electricity_cost} TAKA \n")
+    elif total_units <= 300:
+        electricity_cost = electricity_cost + (75 * 5)
+        print(f"1 - 75 Units cost:            {75 * 5} TAKA \n")
+        total_units = total_units - 75
+        electricity_cost = electricity_cost + (125 * 7)
+        print(f"76 - 200 Units cost:          {125 * 7} TAKA \n")
+        total_units = total_units - 125
+        electricity_cost = electricity_cost + (total_units * 8)
+        print(f"201 - 300 Units cost:         {total_units * 8} TAKA \n")
+        print(f"------------------------------------------")
+        print(f"Total Units cost:             {electricity_cost} TAKA \n")
+
+    elif total_units > 300:
+        electricity_cost = electricity_cost + (75 * 5)
+        print(f"1 - 75 Units cost:            {75 * 5} TAKA \n")
+        total_units = total_units - 75
+        electricity_cost = electricity_cost + (125 * 7)
+        print(f"76 - 200 Units cost:          {125 * 7} TAKA \n")
+        total_units = total_units - 125
+        electricity_cost = electricity_cost + (100 * 8)
+        print(f"201 - 300 Units cost:         {100 * 8} TAKA \n")
+        total_units = total_units - 100
+        electricity_cost = electricity_cost + (total_units * 10)
+        print(f"More than 300 Units cost:     {total_units * 10} TAKA \n")
+        print(f"------------------------------------------")
+        print(f"Total Units cost:             {electricity_cost} TAKA \n")
+
+    else:
+        print("Unit cannot be negative")
 
 
 
-if total_units >= 0:
+
     vat = ((electricity_cost + 50) * 5)/100
     total_payable_electricity_cost = electricity_cost + 50 + vat 
     print(f"\nTotal Units Cost:          {electricity_cost:.2f} TAKA +")
@@ -83,8 +87,9 @@ if total_units >= 0:
     print(f"VAT:                       {vat:.2f} TAKA")
     print(f"------------------------------------------")
     print(f"TOTAL ELECTRICITY BILL:    {total_payable_electricity_cost:.2f} TAKA \n")
-else:
-    print("Unit cannot be negative")
+
+
+
 
 
 
